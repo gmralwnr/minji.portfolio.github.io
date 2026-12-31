@@ -1,0 +1,52 @@
+name: Deploy to GitHub Pages
+
+# develop 브랜치 -> /minji.portfolio.github.io/dev/ (확인용)
+# prd 브랜치 -> /minji.portfolio.github.io/     (운영)
+on:
+  push:
+    branches: [develop, prd]
+
+permissions:
+  contents: write
+
+# 두 배포가 동시에 gh-pages 에 push 하지 않도록 순서대로 실행
+concurrency:
+  group: deploy-gh-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build
+        run: npm run build
+        env:
+          # CI=true 이면 eslint 경고도 빌드 실패로 처리되므로 해제
+          CI: false
+          PUBLIC_URL: ${{ github.ref_name == 'develop' && '/minji.portfolio.github.io/dev' || '/minji.portfolio.github.io' }}
+
+      - name: Deploy dev
+        if: github.ref_name == 'develop'
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: gh-pages
+          folder: build
+          target-folder: dev
+
+      - name: Deploy prd
+        if: github.ref_name == 'prd'
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: gh-pages
+          folder: build
+          # 운영 배포 시 /dev/ 폴더는 지우지 않음
+          clean-exclude: dev
