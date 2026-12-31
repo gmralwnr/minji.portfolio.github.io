@@ -27,15 +27,15 @@
         "technologies": [
           {
             "class": "devicon-spring-plain",
-            "name": "Springboot"
+            "name": "Spring Boot"
           },
           {
             "class": "devicon-java-plain",
             "name": "Java"
           },
           {
-            "class": "devicon-nextjs-original",
-            "name": "next.js"
+            "class": "devicon-nextjs-plain",
+            "name": "Next.js"
           },
           {
             "class": "devicon-react-original",
@@ -47,11 +47,11 @@
           },
           {
             "class": "devicon-javascript-plain",
-            "name": "Javascript"
+            "name": "JavaScript"
           },
           {
             "class": "devicon-mysql-plain",
-            "name": "MySql"
+            "name": "MySQL"
           },
           {
             "class": "devicon-gitlab-plain",
@@ -81,7 +81,7 @@
         "technologies": [
           {
             "class": "devicon-spring-plain",
-            "name": "Springboot"
+            "name": "Spring Boot"
           },
           {
             "class": "devicon-java-plain",
@@ -98,11 +98,11 @@
           
           {
             "class": "devicon-javascript-plain",
-            "name": "Javascript"
+            "name": "JavaScript"
           },
           {
             "class": "devicon-postgresql-plain",
-            "name": "postgresql"
+            "name": "PostgreSQL"
           },
           {
             "class": "devicon-gitlab-plain",
@@ -130,7 +130,7 @@
         "technologies": [
           {
             "class": "devicon-spring-plain",
-            "name": "Springboot"
+            "name": "Spring Boot"
           },
           {
             "class": "devicon-java-plain",
@@ -147,11 +147,11 @@
           
           {
             "class": "devicon-javascript-plain",
-            "name": "Javascript"
+            "name": "JavaScript"
           },
           {
             "class": "devicon-postgresql-plain",
-            "name": "postgresql"
+            "name": "PostgreSQL"
           },
           {
             "class": "devicon-gitlab-plain",
@@ -177,7 +177,7 @@
         "technologies": [
           {
             "class": "devicon-spring-plain",
-            "name": "Springboot"
+            "name": "Spring Boot"
           },
           {
             "class": "devicon-java-plain",
@@ -189,14 +189,14 @@
           },
           {
             "class": "devicon-javascript-plain",
-            "name": "Javascript"
+            "name": "JavaScript"
           },
           {
             "class": "devicon-postgresql-plain",
-            "name": "postgresql"
+            "name": "PostgreSQL"
           },
           {
-            "class": "devicon-amazonwebservices-original",
+            "class": "devicon-amazonwebservices-plain",
             "name": "AWS"
           },
           {
@@ -223,7 +223,7 @@
         "technologies": [
           {
             "class": "devicon-spring-plain",
-            "name": "Springboot"
+            "name": "Spring Boot"
           },
           {
             "class": "devicon-java-plain",
@@ -231,19 +231,19 @@
           },
           {
             "class": "devicon-vuejs-plain",
-            "name": "veu.js"
+            "name": "Vue.js"
           },
           {
             "class": "devicon-javascript-plain",
-            "name": "Javascript"
+            "name": "JavaScript"
           },
           {
             "class": "devicon-mysql-plain",
-            "name": "mySql"
+            "name": "MySQL"
           },
           {
             "class": "devicon-subversion-original",
-            "name": "svn"
+            "name": "SVN"
           },
           {
             "class": "devicon-jenkins-line",
@@ -267,7 +267,7 @@
         "technologies": [
           {
             "class": "devicon-spring-plain",
-            "name": "Springboot"
+            "name": "Spring Boot"
           },
           {
             "class": "devicon-java-plain",
@@ -275,19 +275,19 @@
           },
           {
             "class": "devicon-vuejs-plain",
-            "name": "veu.js"
+            "name": "Vue.js"
           },
           {
             "class": "devicon-javascript-plain",
-            "name": "Javascript"
+            "name": "JavaScript"
           },
           {
             "class": "devicon-mysql-plain",
-            "name": "mySql"
+            "name": "MySQL"
           },
           {
             "class": "devicon-subversion-original",
-            "name": "svn"
+            "name": "SVN"
           },
           {
             "class": "devicon-jenkins-line",
@@ -310,8 +310,8 @@
         "url": "https://github.com/gmralwnr/chat-gpt-clone.git",
         "technologies": [
           {
-            "class": "devicon-nextjs-original",
-            "name": "next.js"
+            "class": "devicon-nextjs-plain",
+            "name": "Next.js"
           },
           {
             "class": "devicon-react-original",
@@ -326,7 +326,7 @@
       {
         "title": "MealZo",
         "startDate": "2022",
-        "description": "아카데미에서 첫 번째 웹 개발 중 하나입니다. 1인가구 증가와 동시에 코로나19 장기화에 따라 가정에서 간편한 식사 대체용으로 밀키트 판매가 급증하였습니다 이에 관리자와 고객의 입장에 서서 편리하게 이용 할 수 있도록 밀키트 판매 쇼핑몰 플랫폼을 개발하였습니다. \n✔️ 주요업무 \n\t▸ 상품 상세 화면 개발\n\t\t- 찜 리스트 count 노출 구현\n\t\t- 상품수량 cont 구현, 리뷰 후기 리스트 조회 개발 \n\t\t- 로그인 후 앞서 시도했던 페이지를 section 값에 담아서 기존 페이지로 이동구현 \n\t\t- 공지사항 필독 게시물 상단고정 쿼리 조회 화면 노출 구현 ",
+        "description": "아카데미에서 첫 번째 웹 개발 중 하나입니다. 1인가구 증가와 동시에 코로나19 장기화에 따라 가정에서 간편한 식사 대체용으로 밀키트 판매가 급증하였습니다 이에 관리자와 고객의 입장에 서서 편리하게 이용 할 수 있도록 밀키트 판매 쇼핑몰 플랫폼을 개발하였습니다. \n✔️ 주요업무 \n\t▸ 상품 상세 화면 개발\n\t\t- 찜 리스트 count 노출 구현\n\t\t- 상품수량 count 구현, 리뷰 후기 리스트 조회 개발 \n\t\t- 로그인 후 앞서 시도했던 페이지를 session 값에 담아서 기존 페이지로 이동구현 \n\t\t- 공지사항 필독 게시물 상단고정 쿼리 조회 화면 노출 구현 ",
         "images": [
           "images/portfolio/mealzo/mealzomain.jpg",
           "images/portfolio/mealzo/mealzomypage1.jpg",
@@ -336,7 +336,7 @@
         "technologies": [
           {
             "class": "devicon-spring-plain",
-            "name": "Springboot"
+            "name": "Spring Boot"
           },
           {
             "class": "devicon-java-plain",
@@ -344,11 +344,11 @@
           },
           {
             "class": "devicon-javascript-plain",
-            "name": "Javascript"
+            "name": "JavaScript"
           },
           {
             "class": "devicon-jquery-plain",
-            "name": "jquery"
+            "name": "jQuery"
           },
           {
             "class": "devicon-oracle-plain",
@@ -360,10 +360,10 @@
           },
           {
             "class": "devicon-css3-plain",
-            "name": "css3"
+            "name": "CSS3"
           },{
             "class": "devicon-html5-plain",
-            "name": "html5"
+            "name": "HTML5"
           }
         ]
       }
