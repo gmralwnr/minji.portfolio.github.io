@@ -1,6 +1,6 @@
 {
     "basic_info": {
-      "name": "{   MinJi Kang  }",
+      "name": "MinJi Kang",
       "email": "gmralwnr@naver.com",
       "titles": [ "Back-end Developer", "Web Developer", "Mountain climber🏔️ ", "CrossFitter🏋️‍♀️" ],
       "social": [
@@ -15,7 +15,7 @@
     "skills": {
       "icons": [
         {
-          "name": "Springboot",
+          "name": "Spring Boot",
           "class": "devicon-spring-plain",
           "level": "80"
         },
@@ -40,7 +40,7 @@
           "level": "80"
         },
         {
-          "name": "Nodejs",
+          "name": "Node.js",
           "class": "devicon-nodejs-plain",
           "level": "80"
         },
@@ -55,17 +55,25 @@
             "level": "80"
         },
         {
-          "name": "Jquery",
+          "name": "Next.js",
+          "class": "devicon-nextjs-plain"
+        },
+        {
+          "name": "Vue.js",
+          "class": "devicon-vuejs-plain"
+        },
+        {
+          "name": "jQuery",
           "class": "devicon-jquery-plain",
           "level": "80"
         },
         {
-          "name": "javascript",
+          "name": "JavaScript",
           "class": "devicon-javascript-plain",
           "level": "80"
         },
         {
-          "name": "HTML 5",
+          "name": "HTML5",
           "class": "devicon-html5-plain",
           "level": "95"
         },
@@ -81,13 +89,17 @@
           "level": "60"
         },
         {
-          "name": "MySql",
+          "name": "MySQL",
           "class": "devicon-mysql-plain",
           "level": "50"
         },
         {
           "class": "devicon-postgresql-plain",
-          "name": "postgresql"
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "AWS",
+          "class": "devicon-amazonwebservices-plain"
         },
         {
           "class": "devicon-gitlab-plain",
