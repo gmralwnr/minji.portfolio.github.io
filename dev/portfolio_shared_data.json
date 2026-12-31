@@ -1,0 +1,106 @@
+{
+    "basic_info": {
+      "name": "{   MinJi Kang  }",
+      "email": "gmralwnr@naver.com",
+      "titles": [ "Back-end Developer", "Web Developer", "Mountain climber🏔️ ", "CrossFitter🏋️‍♀️" ],
+      "social": [
+        {
+          "name": "github",
+          "url": "https://github.com/gmralwnr",
+          "class": "fab fa-github"
+        }
+      ],
+      "image": "images/portfolio/alldot/minji_3.jpg"
+    },
+    "skills": {
+      "icons": [
+        {
+          "name": "Springboot",
+          "class": "devicon-spring-plain",
+          "level": "80"
+        },
+        {
+          "name": "Java",
+          "class": "devicon-java-plain",
+          "level": "95"
+        },
+        {
+          "name": "Maven",
+          "class": "devicon-apache-plain",
+          "level": "80"
+        },
+        {
+          "name": "Tomcat",
+          "class": "devicon-tomcat-line",
+          "level": "90"
+        },
+        {
+          "name": "Gradle",
+          "class": "devicon-gradle-plain",
+          "level": "80"
+        },
+        {
+          "name": "Nodejs",
+          "class": "devicon-nodejs-plain",
+          "level": "80"
+        },
+        {
+            "class": "devicon-typescript-plain",
+            "name": "TypeScript",
+            "level": "80"
+        },
+        {
+            "class": "devicon-react-original",
+            "name": "React",
+            "level": "80"
+        },
+        {
+          "name": "Jquery",
+          "class": "devicon-jquery-plain",
+          "level": "80"
+        },
+        {
+          "name": "javascript",
+          "class": "devicon-javascript-plain",
+          "level": "80"
+        },
+        {
+          "name": "HTML 5",
+          "class": "devicon-html5-plain",
+          "level": "95"
+        },
+        {
+          "name": "CSS3",
+          "class": "devicon-css3-plain",
+          "level": "70"
+        },
+        
+        {
+          "name": "Oracle 11",
+          "class": "devicon-oracle-plain",
+          "level": "60"
+        },
+        {
+          "name": "MySql",
+          "class": "devicon-mysql-plain",
+          "level": "50"
+        },
+        {
+          "class": "devicon-postgresql-plain",
+          "name": "postgresql"
+        },
+        {
+          "class": "devicon-gitlab-plain",
+          "name": "GitLab"
+        },
+        {
+          "class": "devicon-jenkins-line",
+          "name": "Jenkins"
+        },
+        {
+          "class": "devicon-jira-plain",
+          "name": "Jira"
+        }
+]
+    }
+  }

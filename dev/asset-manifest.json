@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/minji.portfolio.github.io/dev/static/css/main.a3b7e1c4.css",
+    "main.js": "/minji.portfolio.github.io/dev/static/js/main.5d61ba54.js",
+    "index.html": "/minji.portfolio.github.io/dev/index.html",
+    "main.a3b7e1c4.css.map": "/minji.portfolio.github.io/dev/static/css/main.a3b7e1c4.css.map",
+    "main.5d61ba54.js.map": "/minji.portfolio.github.io/dev/static/js/main.5d61ba54.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a3b7e1c4.css",
+    "static/js/main.5d61ba54.js"
+  ]
+}
