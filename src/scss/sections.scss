@@ -1,0 +1,311 @@
+$serif: 'Playfair Display', 'Noto Serif KR', Georgia, serif;
+$sans: 'Inter', 'Segoe UI', 'Malgun Gothic', sans-serif;
+
+/* ---------- Shared by every section ---------- */
+.page-section {
+	padding: 90px 24px 110px;
+	background: var(--hero-bg);
+	color: var(--hero-muted);
+	font-family: $sans;
+}
+
+.section-inner {
+	max-width: 1080px;
+	margin: 0 auto;
+}
+
+.section-heading {
+	margin: 0 0 48px;
+	color: var(--hero-ink);
+	font-family: $serif;
+	font-size: clamp(40px, 6vw, 72px);
+	font-weight: 500;
+	line-height: 1.15;
+	letter-spacing: -0.02em;
+	text-align: center;
+}
+
+.surface-card {
+	border: 1px solid var(--hero-edge);
+	border-radius: 28px;
+	background: var(--hero-surface);
+	box-shadow: 0 12px 32px var(--hero-shadow);
+}
+
+.tag-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.tag {
+	padding: 4px 12px;
+	border: 1px solid var(--hero-edge);
+	border-radius: 999px;
+	color: var(--hero-muted);
+	font-size: 13px;
+	line-height: 20px;
+
+	i {
+		margin-right: 6px;
+	}
+}
+
+.tag-main {
+	border-color: transparent;
+	background: var(--hero-accent);
+	color: #fff;
+}
+
+.project-period {
+	color: var(--hero-muted);
+	font-size: 14px;
+}
+
+/* ---------- Projects ---------- */
+.project-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+	gap: 24px;
+}
+
+.project-card {
+	display: flex;
+	flex-direction: column;
+	padding: 10px 10px 22px;
+	font-family: inherit;
+	text-align: left;
+	cursor: pointer;
+	transition: transform 0.25s, border-color 0.25s;
+
+	&:hover {
+		transform: translateY(-6px);
+		border-color: var(--hero-accent-top);
+	}
+
+	&:focus-visible {
+		outline: 3px solid var(--hero-accent-top);
+		outline-offset: 3px;
+	}
+
+	img {
+		width: 100%;
+		height: 210px;
+		border-radius: 19px;
+		object-fit: cover;
+		object-position: top;
+	}
+
+	.project-name {
+		margin: 18px 12px 4px;
+		color: var(--hero-ink);
+		font-size: 20px;
+		font-weight: 600;
+		line-height: 1.4;
+	}
+
+	.project-period {
+		margin: 0 12px;
+	}
+}
+
+/* ---------- Project details ---------- */
+.project-modal {
+	font-family: $sans;
+
+	.modal-content {
+		overflow: hidden;
+		border: 1px solid var(--hero-edge);
+		border-radius: 28px;
+		background: var(--hero-surface);
+		color: var(--hero-muted);
+	}
+
+	/* Show the whole screenshot and never enlarge it past its real size. */
+	.slider-image .awssld__content > img {
+		object-fit: scale-down;
+	}
+
+	@media (min-width: 1100px) {
+		.modal-dialog {
+			max-width: 1000px;
+		}
+	}
+
+	.project-modal-close {
+		position: absolute;
+		top: 14px;
+		right: 14px;
+		z-index: 200;
+		width: 40px;
+		height: 40px;
+		border: 1px solid var(--hero-edge);
+		border-radius: 50%;
+		background: var(--hero-surface);
+		color: var(--hero-ink);
+		font-size: 18px;
+		cursor: pointer;
+	}
+
+	.project-modal-body {
+		padding: 64px 36px 36px;
+	}
+
+	h3 {
+		margin: 0 0 4px;
+		color: var(--hero-ink);
+		font-size: 26px;
+		font-weight: 600;
+
+		a {
+			margin-left: 12px;
+			color: var(--hero-ink);
+		}
+	}
+
+	.project-description {
+		margin: 20px 0 24px;
+		font-size: 15px;
+		line-height: 1.8;
+		white-space: pre-wrap;
+		word-break: keep-all;
+		overflow-wrap: anywhere;
+		tab-size: 4;
+	}
+}
+
+/* ---------- Skills ---------- */
+.skill-grid {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 16px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.skill-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 132px;
+	padding: 22px 8px 16px;
+	border-radius: 22px;
+	font-size: 14px;
+
+	i {
+		margin-bottom: 12px;
+		color: var(--hero-ink);
+		font-size: 40px;
+	}
+}
+
+/* ---------- Experience ---------- */
+#resume {
+	.vertical-timeline::before {
+		background: var(--hero-edge);
+	}
+
+	.vertical-timeline-element-icon {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		background: var(--hero-accent);
+		box-shadow: 0 0 0 5px var(--hero-bg);
+		color: #fff;
+	}
+
+	.experience-icon {
+		font-size: 20px;
+	}
+
+	.vertical-timeline-element-content {
+		padding: 26px;
+		border: 1px solid var(--hero-edge);
+		border-radius: 24px;
+		background: var(--hero-surface);
+		box-shadow: 0 12px 32px var(--hero-shadow);
+	}
+
+	.vertical-timeline-element--no-children .vertical-timeline-element-content {
+		border: 0;
+		background: none;
+		box-shadow: none;
+	}
+
+	.vertical-timeline-element-content-arrow {
+		border-right-color: var(--hero-surface);
+	}
+
+	.vertical-timeline-element-date {
+		padding: 12px 0 0;
+		color: var(--hero-muted);
+		font-size: 15px;
+		opacity: 1;
+	}
+
+	.experience-title {
+		margin: 16px 0 8px;
+		color: var(--hero-ink);
+		font-size: 20px;
+		font-weight: 600;
+		line-height: 1.45;
+		white-space: pre-line;
+		word-break: keep-all;
+		overflow-wrap: anywhere;
+	}
+
+	.experience-company {
+		margin: 0;
+		font-size: 15px;
+		font-weight: 400;
+	}
+
+	.experience-company + .tag-list {
+		margin-top: 18px;
+	}
+
+	@media (min-width: 1170px) {
+		.experience-icon {
+			font-size: 28px;
+		}
+	}
+}
+
+/* ---------- Footer ---------- */
+footer {
+	padding-top: 40px;
+	border-top: 1px solid var(--hero-edge);
+	background: var(--hero-bg);
+	color: var(--hero-muted);
+	font-family: $sans;
+	font-size: 14px;
+	text-align: center;
+
+	.social-links a {
+		color: var(--hero-ink);
+		font-size: 26px;
+	}
+}
+
+@media (max-width: 860px) {
+	.page-section {
+		padding: 64px 16px 80px;
+	}
+
+	.project-modal .project-modal-body {
+		padding: 60px 22px 26px;
+	}
+}
+
+@media (max-width: 767px) {
+	.skill-card {
+		width: 102px;
+	}
+
+	/* Keep the footer clear of the bottom menu. */
+	footer {
+		padding-bottom: 70px;
+	}
+}

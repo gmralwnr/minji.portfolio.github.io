@@ -11,57 +11,42 @@ class Projects extends Component {
   }
 
   render() {
-    let detailsModalShow = (data) => {
+    const { resumeProjects, resumeBasicInfo } = this.props;
+    const detailsModalShow = (data) =>
       this.setState({ detailsModalShow: true, deps: data });
-    };
-
-    let detailsModalClose = () => this.setState({ detailsModalShow: false });
-    if (this.props.resumeProjects && this.props.resumeBasicInfo) {
-      var sectionName = this.props.resumeBasicInfo.section_name.projects;
-      var projects = this.props.resumeProjects.map(function (projects) {
-        return (
-          <div
-            className="col-sm-12 col-md-6 col-lg-4"
-            key={projects.title}
-            style={{ cursor: "pointer" }}
-          >
-            <span className="portfolio-item d-block">
-              <div className="foto" onClick={() => detailsModalShow(projects)}>
-                <div>
-                  <img
-                    src={`${process.env.PUBLIC_URL}/${projects.images[0]}`}
-                    alt="projectImages"
-                    height="230"
-                    style={{marginBottom: 0, paddingBottom: 0, position: 'relative'}}
-                  />
-                  <span className="project-date">{projects.startDate}</span>
-                  <br />
-                  <p className="project-title-settings mt-3">
-                    {projects.title}
-                  </p>
-                </div>
-              </div>
-            </span>
-          </div>
-        );
-      });
-    }
+    const detailsModalClose = () => this.setState({ detailsModalShow: false });
 
     return (
-      <section id="portfolio">
-        <div className="col-md-12">
-          <h1 className="section-title" style={{ color: "black" }}>
-            <span>{sectionName}</span>
-          </h1>
-          <div className="col-md-12 mx-auto" style={{margin: "0 auto"}} >
-            <div className="row mx-auto">{projects}</div>
+      <section id="portfolio" className="page-section">
+        {resumeProjects && resumeBasicInfo && (
+          <div className="section-inner">
+            <h1 className="section-heading">
+              {resumeBasicInfo.section_name.projects}
+            </h1>
+            <div className="project-grid">
+              {resumeProjects.map((project) => (
+                <button
+                  type="button"
+                  className="surface-card project-card"
+                  key={project.title}
+                  onClick={() => detailsModalShow(project)}
+                >
+                  <img
+                    src={`${process.env.PUBLIC_URL}/${project.images[0]}`}
+                    alt=""
+                  />
+                  <span className="project-name">{project.title}</span>
+                  <span className="project-period">{project.startDate}</span>
+                </button>
+              ))}
+            </div>
           </div>
-          <ProjectDetailsModal
-            show={this.state.detailsModalShow}
-            onHide={detailsModalClose}
-            data={this.state.deps}
-          />
-        </div>
+        )}
+        <ProjectDetailsModal
+          show={this.state.detailsModalShow}
+          onHide={detailsModalClose}
+          data={this.state.deps}
+        />
       </section>
     );
   }

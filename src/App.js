@@ -1,6 +1,8 @@
 import React, { Component } from "react";
 import $ from "jquery";
 import "./App.scss";
+import "./scss/sections.scss";
+import Nav from "./components/Nav";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import About from "./components/About";
@@ -82,7 +84,16 @@ class App extends Component {
   render() {
     return (
       <div>
-        <Header sharedData={this.state.sharedData.basic_info} />
+        <Nav
+          sectionNames={
+            this.state.resumeData.basic_info &&
+            this.state.resumeData.basic_info.section_name
+          }
+        />
+        <Header
+          sharedData={this.state.sharedData.basic_info}
+          sharedSkills={this.state.sharedData.skills}
+        />
         <div className="col-md-12 mx-auto text-center language">
           <div
             onClick={() =>

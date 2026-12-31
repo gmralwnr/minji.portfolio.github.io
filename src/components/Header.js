@@ -1,10 +1,9 @@
 import React, { Component } from "react";
-import Typical from "react-typical";
 import Switch from "react-switch";
+import Ribbon from "./Ribbon";
+import "../scss/hero.scss";
 
 class Header extends Component {
-  titles = [];
-
   constructor() {
     super();
     this.state = { checked: false };
@@ -25,75 +24,83 @@ class Header extends Component {
   }
 
   render() {
-    if (this.props.sharedData) {
-      var name = this.props.sharedData.name;
-      var email = this.props.sharedData.email;
-      this.titles = this.props.sharedData.titles.map(x => [ x.toUpperCase(), 1500 ] ).flat();
-    }
-
-    const HeaderTitleTypeAnimation = React.memo( () => {
-      return <Typical className="title-styles" steps={this.titles} loop={50} />
-    }, (props, prevProp) => true);
+    const { name = "", email, titles = [], social = [] } =
+      this.props.sharedData || {};
+    const displayName = name.replace(/[{}]/g, "").trim();
+    const github = social.find((network) => network.name === "github");
+    const skillNames = this.props.sharedSkills
+      ? this.props.sharedSkills.icons.map((skill) => skill.name)
+      : [];
 
     return (
-      <header id="home" style={{ height: window.innerHeight - 140, display: 'block' }}>
-        <div className="row aligner" style={{height: '100%' }}>
-          <div className="col-md-12">
-            <div>
-              <span className="iconify header-icon" data-icon="la:laptop-code" data-inline="false"></span>
-              <br/>
-              <h1 className="mb-0" >
-                <Typical steps={[name]} wrapper="p"/>
-              </h1>
-              <h1 className="mb-0" style={{fontSize:'2.7em'}}>
-                <Typical steps={[email]} wrapper="p"/>
-              </h1>
-              <div className="title-container" style={{marginTop: '3%' }}>
-                <HeaderTitleTypeAnimation />
-              </div>
-              <Switch
-                checked={this.state.checked}
-                onChange={this.onThemeSwitchChange}
-                offColor="#baaa80"
-                onColor="#353535"
-                className="react-switch mx-auto"
-                width={90}
-                height={40}
-                uncheckedIcon={
-                  <span
-                    className="iconify"
-                    data-icon="twemoji:owl"
-                    data-inline="false"
-                    style={{
-                      display: "block",
-                      height: "100%",
-                      fontSize: 25,
-                      textAlign: "end",
-                      marginLeft: "20px",
-                      color: "#353239",
-                    }}
-                  ></span>
-                }
-                checkedIcon={
-                  <span
-                    className="iconify"
-                    data-icon="noto-v1:sun-with-face"
-                    data-inline="false"
-                    style={{
-                      display: "block",
-                      height: "100%",
-                      fontSize: 25,
-                      textAlign: "end",
-                      marginLeft: "10px",
-                      color: "#353239",
-                    }}
-                  ></span>
-                }
-                id="icon-switch"
-              />
-            </div>
-          </div>
+      <header id="home" className="hero">
+        <div className="hero-tools">
+          {github && (
+            <a
+              href={github.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
+              <i className={github.class}></i>
+            </a>
+          )}
+          <Switch
+            aria-label="Dark mode"
+            checked={this.state.checked}
+            onChange={this.onThemeSwitchChange}
+            offColor="#9cc3cf"
+            onColor="#353535"
+            className="react-switch"
+            width={72}
+            height={34}
+            uncheckedIcon={
+              <span
+                className="iconify"
+                data-icon="twemoji:owl"
+                data-inline="false"
+                style={{
+                  display: "block",
+                  height: "100%",
+                  fontSize: 20,
+                  textAlign: "end",
+                  marginLeft: "6px",
+                  color: "#353239",
+                }}
+              ></span>
+            }
+            checkedIcon={
+              <span
+                className="iconify"
+                data-icon="noto-v1:sun-with-face"
+                data-inline="false"
+                style={{
+                  display: "block",
+                  height: "100%",
+                  fontSize: 20,
+                  textAlign: "end",
+                  marginLeft: "6px",
+                  color: "#353239",
+                }}
+              ></span>
+            }
+            id="icon-switch"
+          />
         </div>
+
+        {displayName && (
+          <>
+            <p className="hero-greeting">Hi, I’m</p>
+            <h1 className="hero-name">{displayName}</h1>
+            <p className="hero-role">{titles[0]}</p>
+            <a className="hero-email" href={`mailto:${email}`}>
+              {email}
+            </a>
+          </>
+        )}
+
+        <Ribbon items={titles} className="ribbon-accent" />
+        <Ribbon items={skillNames} className="ribbon-plain" />
       </header>
     );
   }
