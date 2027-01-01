@@ -23,7 +23,7 @@ class About extends Component {
               </div>
               <div className="surface-card about-text">
                 <p className="about-lead">{info.description_header}</p>
-                <p>{info.description}</p>
+                <p className="about-highlight">{info.description}</p>
                 <p>{info.description1}</p>
                 <p>{info.description2}</p>
               </div>

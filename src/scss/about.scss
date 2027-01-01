@@ -26,7 +26,7 @@
 
 		p {
 			margin: 0 0 16px;
-			font-size: 16px;
+			font-size: 15px;
 			line-height: 1.85;
 			white-space: pre-line;
 			word-break: keep-all;
@@ -38,11 +38,23 @@
 		}
 
 		.about-lead {
-			margin-bottom: 26px;
+			margin-bottom: 20px;
 			color: var(--hero-ink);
-			font-size: 24px;
+			// Shrinks with the card so the title stays on one line; wraps below 18px.
+			font-size: clamp(18px, calc((100vw - 500px) / 27), 24px);
+			font-weight: 700;
+			text-wrap: balance;
+			line-height: 1.45;
+		}
+
+		.about-highlight {
+			margin-bottom: 28px;
+			padding-left: 16px;
+			border-left: 3px solid var(--hero-accent);
+			color: var(--hero-ink);
+			font-size: 15px;
 			font-weight: 600;
-			line-height: 1.5;
+			line-height: 1.7;
 		}
 	}
 
@@ -63,7 +75,7 @@
 			padding: 28px 24px;
 
 			.about-lead {
-				font-size: 20px;
+				font-size: clamp(18px, calc((100vw - 100px) / 27), 24px);
 			}
 		}
 	}
