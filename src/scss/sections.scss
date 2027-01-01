@@ -167,10 +167,12 @@ $sans: 'Inter', 'Segoe UI', 'Malgun Gothic', sans-serif;
 		margin: 20px 0 24px;
 		font-size: 15px;
 		line-height: 1.8;
-		white-space: pre-wrap;
 		word-break: keep-all;
 		overflow-wrap: anywhere;
-		tab-size: 4;
+
+		p {
+			margin: 0;
+		}
 	}
 }
 

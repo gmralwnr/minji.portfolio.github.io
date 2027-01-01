@@ -5,6 +5,20 @@ import AwesomeSliderStyles from "../scss/light-slider.scss";
 import AwesomeSliderStyles2 from "../scss/dark-slider.scss";
 import "react-awesome-slider/dist/custom-animations/scale-out-animation.css";
 
+// A description is a list of lines (or one string with "\n").
+// Spaces at the start of a line indent it on screen.
+function toLines(description = "") {
+  return []
+    .concat(description)
+    .join("\n")
+    .replace(/\t/g, "  ")
+    .split("\n")
+    .map((line) => ({
+      text: line.trim(),
+      indent: line.length - line.trimStart().length,
+    }));
+}
+
 class ProjectDetailsModal extends Component {
   render() {
     const { show, onHide, data } = this.props;
@@ -53,7 +67,13 @@ class ProjectDetailsModal extends Component {
             )}
           </h3>
           <p className="project-period">{startDate}</p>
-          <p className="project-description">{description}</p>
+          <div className="project-description">
+            {toLines(description).map(({ text, indent }, i) => (
+              <p key={i} style={{ paddingLeft: `${indent * 0.6}em` }}>
+                {text || "\u00a0"}
+              </p>
+            ))}
+          </div>
           <div className="tag-list">
             {technologies.map((technology, i) => (
               <span className="tag" key={i}>
