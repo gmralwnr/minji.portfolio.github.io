@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/minji.portfolio.github.io/dev/static/css/main.a3b7e1c4.css",
-    "main.js": "/minji.portfolio.github.io/dev/static/js/main.c7613262.js",
+    "main.css": "/minji.portfolio.github.io/dev/static/css/main.04b42854.css",
+    "main.js": "/minji.portfolio.github.io/dev/static/js/main.de7308cc.js",
     "index.html": "/minji.portfolio.github.io/dev/index.html",
-    "main.a3b7e1c4.css.map": "/minji.portfolio.github.io/dev/static/css/main.a3b7e1c4.css.map",
-    "main.c7613262.js.map": "/minji.portfolio.github.io/dev/static/js/main.c7613262.js.map"
+    "main.04b42854.css.map": "/minji.portfolio.github.io/dev/static/css/main.04b42854.css.map",
+    "main.de7308cc.js.map": "/minji.portfolio.github.io/dev/static/js/main.de7308cc.js.map"
   },
   "entrypoints": [
-    "static/css/main.a3b7e1c4.css",
-    "static/js/main.c7613262.js"
+    "static/css/main.04b42854.css",
+    "static/js/main.de7308cc.js"
   ]
 }
